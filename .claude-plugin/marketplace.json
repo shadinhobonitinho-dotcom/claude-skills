@@ -6,7 +6,7 @@
     {
       "name": "shadinho-skills",
       "source": "./",
-      "description": "As skills software-architect e scenario-engine."
+      "description": "Todas as skills do pacote."
     }
   ]
 }

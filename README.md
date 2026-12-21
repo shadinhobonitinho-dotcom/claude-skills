@@ -12,6 +12,7 @@ As skills deste pacote partem da mesma ideia: separar fato de hipótese, preferi
 |---|---|
 | [`software-architect`](skills/software-architect/SKILL.md) | **Como** construir isso? |
 | [`scenario-engine`](skills/scenario-engine/SKILL.md) | **Vale a pena** seguir por aqui? |
+| [`code-auditor`](skills/code-auditor/SKILL.md) | O que está **errado** neste código? |
 
 ### software-architect
 
@@ -40,9 +41,22 @@ Use o scenario-engine em modo rápido: vale continuar meu projeto X
 ou começar outro?
 ```
 
-### Usando as duas juntas
+### code-auditor
 
-Primeiro o `scenario-engine`, para decidir se o projeto merece seu tempo. Depois o `software-architect`, para decidir como construir.
+Audita código em busca de bugs, falhas de segurança, lentidão e problemas de manutenção. Só analisa: não mexe nos arquivos, a menos que você peça.
+
+- Separa o que é confirmado, provável, possível ou só uma melhoria
+- Ajusta a profundidade em 3 níveis: revisão pontual, funcionalidade ou projeto inteiro
+- Dá prioridade a cada problema e explica o impacto e a correção
+- Se não achar nada relevante, diz isso em vez de inventar defeito
+
+```
+Use o code-auditor no sistema de login antes de eu publicar.
+```
+
+### Usando as três juntas
+
+Primeiro o `scenario-engine`, para decidir se o projeto merece seu tempo. Depois o `software-architect`, para decidir como construir. Com o código pronto, o `code-auditor`, para achar o que está errado antes de publicar.
 
 ## Instalação
 
@@ -68,6 +82,10 @@ No Windows, `~` é a sua pasta de usuário (ex.: `C:\Users\SeuNome\.claude\skill
 ### Claude no site e no app
 
 Baixe o `SKILL.md` da skill que você quer e envie pela área de Skills, nas configurações do Claude.
+
+## Adicionar uma skill nova
+
+São 4 passos curtos, com um modelo pronto para copiar: [ADICIONAR-SKILL.md](ADICIONAR-SKILL.md).
 
 ## Limites
 

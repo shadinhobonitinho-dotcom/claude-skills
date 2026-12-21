@@ -1,7 +1,7 @@
 {
   "name": "shadinho-skills",
-  "description": "Skills em português para pensar melhor antes de agir: arquitetura de software e análise de decisões por cenários.",
-  "version": "1.0.0",
+  "description": "Skills em português para pensar melhor antes de agir: arquitetura de software, análise de decisões e auditoria de código.",
+  "version": "1.1.0",
   "author": { "name": "shadinhobonitinho-dotcom" },
   "repository": "https://github.com/shadinhobonitinho-dotcom/claude-skills",
   "license": "MIT"
