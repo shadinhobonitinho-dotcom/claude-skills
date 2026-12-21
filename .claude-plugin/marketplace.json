@@ -1,0 +1,12 @@
+{
+  "name": "shadinho",
+  "description": "Pacote de skills em português para o Claude.",
+  "owner": { "name": "shadinhobonitinho-dotcom" },
+  "plugins": [
+    {
+      "name": "shadinho-skills",
+      "source": "./",
+      "description": "As skills software-architect e scenario-engine."
+    }
+  ]
+}
