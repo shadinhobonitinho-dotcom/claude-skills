@@ -14,6 +14,7 @@ As skills deste pacote partem da mesma ideia: separar fato de hipótese, preferi
 | [`scenario-engine`](skills/scenario-engine/SKILL.md) | **Vale a pena** seguir por aqui? |
 | [`code-auditor`](skills/code-auditor/SKILL.md) | O que está **errado** neste código? |
 | [`weakness-hunter`](skills/weakness-hunter/SKILL.md) | Como alguém poderia **quebrar** isso? |
+| [`context-engineering`](skills/context-engineering/SKILL.md) | **O que o Claude precisa saber** para continuar? |
 
 ### software-architect
 
@@ -55,6 +56,20 @@ Audita código em busca de bugs, falhas de segurança, lentidão e problemas de 
 Use o code-auditor no sistema de login antes de eu publicar.
 ```
 
+### context-engineering
+
+Cuida do que o Claude lê e lembra em projetos longos: busca o que importa, confere se ainda vale e deixa o trabalho pronto para continuar em outra sessão.
+
+- Separa fato, decisão, hipótese e o que ainda não se sabe
+- Lê só o necessário, em vez do projeto inteiro, o que economiza tokens
+- Avisa quando um pedido novo contradiz uma decisão antiga
+- Fecha sessões longas com um resumo curto de continuidade (handoff)
+
+```
+Use o context-engineering para preparar um handoff
+e continuar este projeto em outra conversa.
+```
+
 ### weakness-hunter
 
 Procura como um software pode ser quebrado ou burlado: segurança, regras de negócio e reação a falhas. É para sistemas seus ou que você tem autorização para testar.
@@ -71,7 +86,7 @@ dá para um jogador editar a ficha de outro?
 
 ### Usando todas juntas
 
-Primeiro o `scenario-engine`, para decidir se o projeto merece seu tempo. Depois o `software-architect`, para decidir como construir. Com o código pronto, o `code-auditor`, para achar o que está errado, e o `weakness-hunter`, para tentar quebrar o que parece certo antes de publicar.
+Primeiro o `scenario-engine`, para decidir se o projeto merece seu tempo. Depois o `software-architect`, para decidir como construir. Com o código pronto, o `code-auditor`, para achar o que está errado, e o `weakness-hunter`, para tentar quebrar o que parece certo antes de publicar. O `context-engineering` acompanha o caminho todo, principalmente ao trocar de sessão.
 
 ## Instalação
 
