@@ -13,6 +13,7 @@ As skills deste pacote partem da mesma ideia: separar fato de hipótese, preferi
 | [`software-architect`](skills/software-architect/SKILL.md) | **Como** construir isso? |
 | [`scenario-engine`](skills/scenario-engine/SKILL.md) | **Vale a pena** seguir por aqui? |
 | [`code-auditor`](skills/code-auditor/SKILL.md) | O que está **errado** neste código? |
+| [`weakness-hunter`](skills/weakness-hunter/SKILL.md) | Como alguém poderia **quebrar** isso? |
 
 ### software-architect
 
@@ -54,9 +55,23 @@ Audita código em busca de bugs, falhas de segurança, lentidão e problemas de 
 Use o code-auditor no sistema de login antes de eu publicar.
 ```
 
-### Usando as três juntas
+### weakness-hunter
 
-Primeiro o `scenario-engine`, para decidir se o projeto merece seu tempo. Depois o `software-architect`, para decidir como construir. Com o código pronto, o `code-auditor`, para achar o que está errado antes de publicar.
+Procura como um software pode ser quebrado ou burlado: segurança, regras de negócio e reação a falhas. É para sistemas seus ou que você tem autorização para testar.
+
+- Caça as suposições do código ("isso nunca vai acontecer") e testa se existe proteção de verdade
+- Investiga como falhas pequenas podem se combinar em uma grande
+- Separa o que é confirmado, provável e hipótese, e lista o que não foi testado
+- Tem critério de parada: não inventa vulnerabilidade para encher relatório
+
+```
+Use o weakness-hunter no meu app, no ambiente local:
+dá para um jogador editar a ficha de outro?
+```
+
+### Usando todas juntas
+
+Primeiro o `scenario-engine`, para decidir se o projeto merece seu tempo. Depois o `software-architect`, para decidir como construir. Com o código pronto, o `code-auditor`, para achar o que está errado, e o `weakness-hunter`, para tentar quebrar o que parece certo antes de publicar.
 
 ## Instalação
 
